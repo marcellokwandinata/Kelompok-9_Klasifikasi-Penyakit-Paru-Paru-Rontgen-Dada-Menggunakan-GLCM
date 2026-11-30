@@ -1,0 +1,6 @@
+,Bacterial Pneumonia,Corona Virus Disease,Normal,Tuberculosis,Viral Pneumonia
+Bacterial Pneumonia,59,0,8,0,27
+Corona Virus Disease,0,77,0,1,1
+Normal,1,1,71,0,5
+Tuberculosis,0,4,0,88,1
+Viral Pneumonia,30,3,7,0,66

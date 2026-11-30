@@ -1,0 +1,5 @@
+Jenis,Algoritma,Input,Akurasi CV (%),Std Akurasi,F1 CV (%),Precision CV (%),Recall CV (%),Waktu Latih (s),Waktu Prediksi (s),Akurasi Uji (%),F1 Uji (%)
+Deep Learning,MobileNetV2,Embedding MobileNetV2 (1280),79.4286,1.5178,78.8996,79.3704,78.8922,10.2868,1.7035,80.2222,81.0798
+Machine Learning,SVM,Fitur GLCM (72),71.4286,1.8808,70.6933,71.4002,70.8491,2.2151,0.5582,71.1111,71.562
+Machine Learning,Random Forest,Fitur GLCM (72),66.2857,2.379,65.4484,65.7816,65.6704,2.7296,0.6215,65.5556,66.0995
+Deep Learning,CNN (dari nol),Piksel 128x128,26.2857,1.7405,16.6101,24.9458,25.8396,202.1708,0.9233,41.7778,34.918
